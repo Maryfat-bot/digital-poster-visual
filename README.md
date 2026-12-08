@@ -1,6 +1,6 @@
 # Digital Macalline Hero Visual
 
-数字美凯龙长图主视觉 Codex skill。按每期主题生成一张年轻、干净的 3D 无字主视觉。
+长图主视觉 Codex skill。按每期主题生成一张年轻、干净的 3D 无字主视觉。
 
 ## 画面规则
 
