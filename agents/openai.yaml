@@ -1,0 +1,4 @@
+interface:
+  display_name: "数字美凯龙长图主视觉"
+  short_description: "生成828×1640无文字主视觉，预留顶部600px标题区"
+  default_prompt: "Use $digital-macalline-hero-visual to create this issue’s title-free main visual."
