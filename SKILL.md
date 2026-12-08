@@ -1,11 +1,11 @@
 ---
-name: digital-macalline-hero-visual
-description: Create a title-free 828×1640 main visual for a Digital Macalline long infographic, with a 600px title-safe background area. Use when the user requests the hero artwork only, not a full article layout.
+name: digital-poster-visual
+description: Create a title-free 828×1640 main visual for a Digital long-form infographic, with a 600px title-safe background area. Use when the user requests the hero artwork only, not a full article layout.
 ---
 
-# Digital Macalline Hero Visual
+# Digital Poster Visual
 
-Create one standalone main visual for a Digital Macalline long-form graphic. The image is designed to sit below later-added title copy, so generate no text in the artwork.
+Create one standalone main visual for a Digital long-form graphic. The image is designed to sit below later-added title copy, so generate no text in the artwork.
 
 ## Fixed composition
 
