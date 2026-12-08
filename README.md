@@ -19,12 +19,12 @@
 
 ## 安装到个人 Codex skills 目录
 
-将整个 `digital-macalline-hero-visual` 文件夹放入 `~/.codex/skills/`。目录结构应保持为：
+将整个 `digital-poster-visual` 文件夹放入 `~/.codex/skills/`。目录结构应保持为：
 
 ```text
-~/.codex/skills/digital-macalline-hero-visual/SKILL.md
-~/.codex/skills/digital-macalline-hero-visual/agents/openai.yaml
-~/.codex/skills/digital-macalline-hero-visual/scripts/compose_hero.py
+~/.codex/skills/digital-poster-visual/SKILL.md
+~/.codex/skills/digital-poster-visual/agents/openai.yaml
+~/.codex/skills/digital-poster-visual/scripts/compose_hero.py
 ```
 
 ## 使用画布脚本
